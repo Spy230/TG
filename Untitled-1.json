@@ -1,0 +1,26 @@
+{
+  "type": "line",
+  "data": {
+    "labels": [1, 10, 100, 1000, 10000, 100000],
+    "datasets": [{
+      "label": "АЧХ (дБ)",
+      "data": [
+        20 * Math.log10(1 / Math.sqrt(1 + (1 * 1000 * 1e-6)  2 - (1 * 100 * 1e-6 * 1e-6)  2)),
+        20 * Math.log10(1 / Math.sqrt(1 + (10 * 1000 * 1e-6)  2 - (10 * 100 * 1e-6 * 1e-6)  2)),
+        20 * Math.log10(1 / Math.sqrt(1 + (100 * 1000 * 1e-6)  2 - (100 * 100 * 1e-6 * 1e-6)  2)),
+        20 * Math.log10(1 / Math.sqrt(1 + (1000 * 1000 * 1e-6)  2 - (1000 * 100 * 1e-6 * 1e-6)  2)),
+        20 * Math.log10(1 / Math.sqrt(1 + (10000 * 1000 * 1e-6)  2 - (10000 * 100 * 1e-6 * 1e-6)  2)),
+        20 * Math.log10(1 / Math.sqrt(1 + (100000 * 1000 * 1e-6)  2 - (100000 * 100 * 1e-6 * 1e-6)  2))
+      ],
+      "borderColor": "#FF6384",
+      "backgroundColor": "#FF6384",
+      "fill": false
+    }]
+  },
+  "options": {
+    "scales": {
+      "x": {"type": "logarithmic", "title": {"display": true, "text": "Частота (Гц)"}},
+      "y": {"title": {"display": true, "text": "Амплитуда (дБ)"}}
+    }
+  }
+}
